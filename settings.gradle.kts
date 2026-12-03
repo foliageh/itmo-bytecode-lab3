@@ -1,1 +1,1 @@
-rootProject.name = "bytecode-template"
+rootProject.name = "itmo-bytecode-lab3"
